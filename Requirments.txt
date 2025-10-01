@@ -1,0 +1,43 @@
+🟢 First: Product-related Questions
+
+Which products generate the highest revenue (LineTotal)?
+Columns: sales.LineTotal, product.ProductName
+
+Which product categories have the highest sales over time?
+Columns: product.Product Category, sales.OrderDate
+
+What is the average discount (UnitPriceDiscount) per product, and do products with higher discounts sell more?
+
+What is the average DaysToManufacture for the top-selling products?
+
+Which products have exceeded the SafetyStockLevel more than once?
+
+Which subcategories rely most on discounts to drive sales?
+
+🟢 Second: Customer-related Questions
+
+Who are the top 10 customers by total purchases (LineTotal)?
+
+What is the average number of orders (SalesOrderID) per customer?
+
+Do customers linked to a specific store (StoreID) buy certain products more than others?
+
+What is the difference in average spending between individual customers (Title = Mr./Ms.) and company customers (StoreID ≠ NULL)?
+
+What percentage of customers stopped purchasing after their first order (one-time customers)?
+
+What are the seasonal purchasing patterns of customers, such as whether buying increases in certain months?
+
+🟢 Third: Region-related Questions
+
+Which region (Region Name) generates the highest revenue?
+
+What percentage of total sales comes from each Region Group?
+
+Is there a relationship between discounts (UnitPriceDiscount) and sales volume in specific regions?
+
+Do top-selling products differ across regions?
+
+What is the year-over-year (YoY) sales growth for each region (Region Name)?
+
+Which region has the largest number of new customers (first-time buyers)?

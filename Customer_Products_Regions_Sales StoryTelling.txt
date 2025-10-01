@@ -1,0 +1,54 @@
+🚀 From Data to Insights: Unlocking Customer, Product & Sales Performance
+
+Over the past weeks, I’ve been working on transforming raw business data into actionable insights using Power BI. The goal was clear: to understand customers better, optimize products, and track sales efficiency. Here’s the story behind the dashboards I built:
+
+🔹 Customer & Region Dashboard
+I started by analyzing customer behavior and regional performance. Key highlights include:
+
+Average customer spend: $1.03K
+
+YoY Sales growth: 78% 📈
+
+Regional profit leaders: North America ($2.84M) and Pacific ($2.53M)
+
+This helped identify where the strongest customer base lies and which regions drive profitability.
+
+🔹 Products Dashboard
+Next, I focused on product categories and profitability.
+
+Total product revenue: $33M
+
+Highest revenue driver: Bikes ($154K list price)
+
+Top-performing product: Mountain-200 Bikes ($0.46M profit)
+
+Revenue by color revealed that Black products ($71K) dominate sales.
+
+These insights empower better decisions on pricing, product focus, and demand forecasting.
+
+🔹 Sales Dashboard
+Finally, I broke down sales performance across time and customers.
+
+Total cost: $21.86M
+
+Revenue after discounts: $29.72M
+
+Profit peaked in May ($0.90M) and November ($0.81M)
+
+Top customers placed orders of up to 76 units
+
+This analysis uncovered seasonal patterns and customer segments that consistently drive profitability.
+
+✨ What began as raw data has now turned into a clear business story—showing where growth is coming from, how customers are behaving, and which products and regions fuel success.
+
+💡 How I built it:
+
+Power Query for data cleaning & transformation
+
+Data Modeling to connect relationships between tables
+
+DAX measures to calculate KPIs (Revenue, Profit, Growth, Averages)
+
+Power BI for visualization and storytelling
+
+I’m excited to keep building more data-driven stories and turning numbers into strategies.
